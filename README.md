@@ -231,6 +231,7 @@ English | [中文](README-zh.md)
 + [Google Cloud Prediction](https://cloud.google.com/prediction/docs/) - Google Cloud Prediction API provides a RESTful API to build Machine Learning models. Prediction's cloud-based machine learning tools can help analyze your data to add various features to your applications, such as customer sentiment analysis, spam detection, recommendation systems, and more.
 + [IBM Watson](https://developer.ibm.com/watson/) - Allow developers to build applications that utilize machine learning technologies such as natural language processing, computer vision, and prediction.
 + [Microsoft Azure Machine Learning](https://azure.microsoft.com/en-us/services/cognitive-services/) - The Microsoft Azure Machine Learning platform provides capabilities such as natural language processing, recommendation engine, pattern recognition, computer vision, and predictive modeling.
++ [SwarmX](https://x402-swarms-production.up.railway.app) - Multi-agent AI orchestration API with x402 micropayments. 47 endpoints for contract audits, DeFi risk scoring, code audits, research reports, fact-checking, compliance, and more. Pay per call with USDC ($0.001-$5). 39 MCP tools. Free tier available. [GitHub](https://github.com/ItachiDevv/eliza-x402-swarms).
 
 ### Maps
 + [Amap](http://lbs.amap.com/) - Access to Amap's web APIs.(**Missing English Docs**)
